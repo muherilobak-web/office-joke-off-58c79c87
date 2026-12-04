@@ -9,7 +9,7 @@ import os
 
 JOKE = (
     "My coworker typed in the team chat for eleven minutes, then the "
-    "dots vanished, taking the only feedback I have ever received from him."
+    "dots vanished — the only feedback he has ever given me."
 )
 
 
